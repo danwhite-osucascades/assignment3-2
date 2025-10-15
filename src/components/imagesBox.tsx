@@ -5,7 +5,6 @@ import { Box } from "@mui/material"
 import { ImageData } from "@/types/imageData"
 import ImageCard from "./imageCard"
 
-
 export default function ImagesBox() {
     const [images, setImages] = useState<ImageData[]>([])
 
