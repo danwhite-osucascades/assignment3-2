@@ -1,7 +1,9 @@
+import ImagesBox from "@/components/imagesBox";
+
 export default function Home() {
   return (
     <main>
-      <div>Hello world!</div>
+      <ImagesBox />
     </main>
   );
 }
